@@ -1,2 +1,2 @@
 # -
-一键生成水印，AI生成
+> **Note:** This repository contains AI-generated code.
